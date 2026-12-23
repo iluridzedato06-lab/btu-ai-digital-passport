@@ -85,3 +85,4 @@ make e2e         # real browser: sign-in, download, hash match, tamper, update, 
 
 See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [docs/GOOGLE_SHEETS.md](docs/GOOGLE_SHEETS.md).
 Both are configuration only; no code changes.
+Authors: Davit Iluridze and Giga Gogokhia
